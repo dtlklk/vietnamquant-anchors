@@ -1,0 +1,6 @@
+Vietnam Quant (vietnamquant.com) - Daily EOD Cryptographic Ledger Anchor
+Date (UTC+7): 2026-12-04
+Export Sequence: Export #23
+Current Ledger SHA-256: 680e11727075b1f334d4c2affe8c0b7e3a02f5c3ace900efadccbf5a97309533
+Cumulative Chain Link Seal: 4d505e4b7718fe38b302539eac87fb489243f420423201eef06a574a476c5271
+Genesis SHA-256: 1330dae16ce9fe09c8a5f943997723b1e230902afa02c2fa0d8eec1225ae57c0
