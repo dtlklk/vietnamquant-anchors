@@ -1,0 +1,13 @@
+{
+  "session_date": "2026-12-10",
+  "anchored_at_utc7": "2026-12-10 20:08:15",
+  "export_seq": "Export #27",
+  "genesis_sha256": "1330dae16ce9fe09c8a5f943997723b1e230902afa02c2fa0d8eec1225ae57c0",
+  "prev_export_sha256": "48758cad709b6149372083f05d7e8d5d5dc83f7019705492bede611dfa48e6de",
+  "current_ledger_sha256": "a44731eeca88acf0d2a7edf4b45a5a3ce18d7ed3e68d30bd4dd97e2360544edb",
+  "chain_link_seal": "877db63a1232d51261b93272ffea65221c2f30ca673d39555d575520d7ec4ff7",
+  "book1_nav_vnd": 452461966.0,
+  "book2_nav_vnd": 356427809.0,
+  "bitcoin_ots_status": "Anchored to Bitcoin OTS (ledger_20261210.txt.ots, 237B)",
+  "bitcoin_ots_proof_base64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIox1vQ03P98emApUREzI6bJhd0nY9UipDkv4o6zs9UC/wCA/nJPgLyzwACPAg44Ai6xzA/RXSkluZ24yIzAsoP8m9oDogAFTOCLwgI6oI8BA3a5dj7qjeBqT2hFkQ2cTzCPEgBilIB/0upf8i5RUONgR0kcAm9vOfQWvU5F54mm2BulAI8QRrGqRI8AgZVr+j3L5ihgCD3+MNLvkMji4taHR0cHM6Ly9hbGljZS5idGMuY2FsZW5kYXIub3BlbnRpbWVzdGFtcHMub3Jn"
+}
